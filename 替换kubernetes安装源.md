@@ -13,7 +13,7 @@ kubernetes是谷歌公司弄的东西，google这个名词，国内不方便，�
 `apt-get update`
 `apt-get install -y kubelet kubeadm kubectl`
 
-安装指定版本：
+安装指定版本:
  `apt-get install kubeadm=1.11.3-00 kubectl=1.11.3-00 kubelet=1.11.3-00 -y`
 
 > ## _**国内源**_
